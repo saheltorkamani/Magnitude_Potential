@@ -1,0 +1,21 @@
+name: env_mag_gpu
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pytorch
+  - torchvision
+  - torchaudio
+  - pytorch-cuda=12.4  # Closest to 12.6.3, should be compatible
+  - numpy=1.24.3
+  - h5py=3.10.0
+  - matplotlib=3.7.1
+  - scikit-learn=1.3.2
+  - pip
+  - pip:
+    - rbo
+    - pandas
+    - jupyter

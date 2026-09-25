@@ -1,0 +1,22 @@
+name: env_mag
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11.11
+  - python-lmdb 
+  - pytorch=2.0.1
+  - torchvision
+  - torchaudio  
+  - numpy=1.24.3
+  - h5py=3.10.0
+  - matplotlib=3.7.1
+  - scikit-learn=1.3.2
+  - pip
+  - pip:
+      - tensorflow==2.12.0
+      - rbo
+  - pandas
+  - jupyter
